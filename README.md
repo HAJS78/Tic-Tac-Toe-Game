@@ -1,4 +1,4 @@
-🏦 Simple Banking Management System
+
 
 A console-based C++ Tic-Tac-Toe game.
 
